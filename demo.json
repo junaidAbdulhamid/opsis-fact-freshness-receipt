@@ -1,0 +1,15 @@
+{
+  "facts": [
+    {"fact_id": "reading-date", "revision": 1, "value": "May 8"},
+    {"fact_id": "reading-date", "revision": 2, "value": "May 15"},
+    {"fact_id": "venue", "revision": 1, "value": "Oak Room"},
+    {"fact_id": "stock-label", "revision": 1, "value": "New arrivals"},
+    {"fact_id": "stock-label", "revision": 1, "value": "Spring picks"}
+  ],
+  "claims": [
+    {"claim_id": "event-completion", "fact_id": "reading-date", "revision": 1, "value": "May 8"},
+    {"claim_id": "venue-completion", "fact_id": "venue", "revision": 1, "value": "Oak Room"},
+    {"claim_id": "stock-completion", "fact_id": "stock-label", "revision": 1, "value": "Spring picks"},
+    {"claim_id": "hours-completion", "fact_id": "opening-hours", "revision": 1, "value": "9 AM"}
+  ]
+}
